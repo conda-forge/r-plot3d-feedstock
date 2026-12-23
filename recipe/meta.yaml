@@ -3,7 +3,7 @@
 
 package:
   name: r-plot3d
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 88b17af8b0eeb16e0ab69378c800eb843f5834acc100eb79e54338b9f1a5fd75
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
